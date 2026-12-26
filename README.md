@@ -1,8 +1,8 @@
-# 🖥️ SIMPRODI Desktop (Study Program Administration Toolkit)
+# SIMPRODI Desktop
 
 SIMPRODI Desktop is a Windows desktop toolkit built for administrative staff of an academic study program (Program Studi). It automates recurring paperwork that used to be done by hand: generating academic-warning (SP) and dismissal (DO) letters from raw academic-export data, batch-creating advisor/course folders, filling in certification-participant PDF forms from Excel rosters, and diffing two versions of a document.
 
-## ✨ Key Features
+## Features
 
 * **SP & DO Letter Generation:** Builds the SP Tahap Awal, SP Tahap Akhir, and DO candidate lists for the current semester straight from raw active/inactive/graduate student exports, applying the campus's academic-warning rules automatically.
 * **Escalation Tracking:** Reads past semesters' SP/DO recap files (old or new sheet format, auto-detected) to show which students' warning level has escalated since last time, without relying on manually-typed "SP level" columns.
@@ -13,7 +13,7 @@ SIMPRODI Desktop is a Windows desktop toolkit built for administrative staff of 
 * **Document Comparison:** Diffs two versions of a Word/PDF document and renders a side-by-side HTML report with word-level highlighting.
 * **Offline & Portable:** Ships as a single standalone `.exe` - no installation, no internet connection required.
 
-## 💻 Application Preview
+## Preview
 
 ![Buat Folder Dosen Wali](./previews/01-buat-folder-dosen-wali.png)
 *Batch-create advisor folders from a pasted name list.*
@@ -27,7 +27,7 @@ SIMPRODI Desktop is a Windows desktop toolkit built for administrative staff of 
 ![Bandingkan Dokumen](./previews/04-bandingkan-dokumen.png)
 *Compare two document versions and highlight the differences.*
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Python 3.11+
 * **GUI:** Tkinter (`ttk`)
@@ -36,7 +36,7 @@ SIMPRODI Desktop is a Windows desktop toolkit built for administrative staff of 
 * **Document diffing:** python-docx + PDF text extraction
 * **Packaging:** PyInstaller (single-file Windows `.exe`)
 
-## ⚙️ Installation & Setup
+## Getting Started
 
 **For end users (recommended):** download `SIMPRODI Desktop.exe` from the [**latest release**](https://github.com/fandipres/simprodi-desktop/releases/latest) and double-click it. No installation needed - Windows may show an "unsigned app" warning on first run (click *More info* > *Run anyway*).
 
@@ -58,15 +58,15 @@ pyinstaller --noconfirm "SIMPRODI Desktop.spec"
 
 The output is generated at `dist/SIMPRODI Desktop.exe`.
 
-## 📖 Documentation
+## Documentation
 
 The full user guide - step-by-step instructions per tool, the SP/DO warning rules, the `data/` folder conventions, and the MIKA export filters used as the data source - lives in [`Panduan Pengguna SIMPRODI Desktop.docx`](./Panduan%20Pengguna%20SIMPRODI%20Desktop.docx) in this repository (Indonesian).
 
-## 🔗 Links
+## Links
 
 * **Download:** [Latest Release](https://github.com/fandipres/simprodi-desktop/releases/latest)
 * **Repository:** [github.com/fandipres/simprodi-desktop](https://github.com/fandipres/simprodi-desktop)
 
-## 📄 License
+## License
 
 This is an internal administrative tool for an Informatics Engineering study program. Contact the project owner regarding usage or distribution.
